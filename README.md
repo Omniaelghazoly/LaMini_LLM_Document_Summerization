@@ -1,5 +1,8 @@
 #  Document Summarization App
 
+## Streamlit APP
+![app Screenshot](app.jpeg)
+
 A simple **Streamlit web app** for summarizing PDF documents using **HuggingFace Transformers** and **LangChain**.  
 This app allows you to upload a PDF, preview it in the browser, extract its text, and generate a concise summary.  
 
@@ -17,9 +20,6 @@ If you have a GPU available, it will use it automatically for faster processing.
 - (Optional) OCR support with `txtai` for scanned/image PDFs.
 - **CPU-friendly**: No special hardware needed.
 
-## Streamlit APP
-![app Screenshot](app.jpeg)
-
 
 ## Installation
 
@@ -29,7 +29,4 @@ git clone https://github.com/Omniaelghazoly/LaMini_LLM_Document_Summerization.gi
 cd LaMini_LLM_Document_Summerization
 
 
-Run the Streamlit app:
-
-` streamlit run app.py`
 
