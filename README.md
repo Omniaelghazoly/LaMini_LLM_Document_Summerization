@@ -30,6 +30,6 @@ cd LaMini_LLM_Document_Summerization
 
 
 Run the Streamlit app:
-```
-streamlit run app.py
-```
+
+` streamlit run app.py`
+
